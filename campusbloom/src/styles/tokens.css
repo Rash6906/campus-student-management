@@ -1,0 +1,81 @@
+/* Design tokens: every colour, shadow and size used by the app lives here.
+   Dark mode simply replaces the values under [data-theme='dark']. */
+
+:root {
+  --font-body: 'Figtree Variable', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-display: 'Bricolage Grotesque Variable', 'Figtree Variable', 'Segoe UI', system-ui, sans-serif;
+
+  /* Brand */
+  --primary: #3987f5;        /* sky blue: fills, charts */
+  --primary-ink: #1d5bc8;    /* darker blue for text on light backgrounds */
+  --primary-soft: #e4effe;
+  --accent: #8175e8;         /* soft violet */
+  --accent-ink: #5748c9;
+  --accent-soft: #e9e9ff;    /* soft lavender */
+  --success: #42a889;
+  --success-ink: #1f7058;
+  --success-soft: #dff3ec;
+  --danger: #d9534f;
+  --danger-ink: #b0332f;
+  --danger-soft: #fce9e8;
+
+  /* Surfaces and text */
+  --bg: #f4f8ff;
+  --surface: #ffffff;
+  --surface-2: #f7faff;
+  --lavender: #e9e9ff;
+  --text: #172544;
+  --muted: #55658a;
+  --line: #e1e9f7;
+  --line-strong: #cdd9ee;
+  --highlight: rgba(255, 255, 255, 0.9);
+
+  /* Buttons (white text needs a darker blue to stay readable) */
+  --btn-bg: linear-gradient(180deg, #3479ea, #2766d6);
+  --btn-shadow: 0 1px 0 rgba(255, 255, 255, 0.28) inset, 0 8px 16px rgba(39, 102, 214, 0.3);
+
+  /* Soft layered shadows give the cards their gentle 3D lift */
+  --shadow-sm: 0 1px 2px rgba(23, 37, 68, 0.05), 0 4px 10px rgba(57, 135, 245, 0.06);
+  --shadow-md: 0 1px 0 var(--highlight) inset, 0 2px 4px rgba(23, 37, 68, 0.04), 0 14px 30px rgba(57, 135, 245, 0.12);
+  --shadow-lg: 0 2px 6px rgba(23, 37, 68, 0.06), 0 28px 56px rgba(57, 135, 245, 0.2);
+
+  --radius-sm: 12px;
+  --radius: 18px;
+  --radius-lg: 28px;
+
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  --primary: #5b9dff;
+  --primary-ink: #8dbbff;
+  --primary-soft: rgba(91, 157, 255, 0.16);
+  --accent: #9a90f2;
+  --accent-ink: #bab3ff;
+  --accent-soft: rgba(154, 144, 242, 0.18);
+  --success: #52c2a2;
+  --success-ink: #7ad9bc;
+  --success-soft: rgba(82, 194, 162, 0.16);
+  --danger: #f0807b;
+  --danger-ink: #ff9f9a;
+  --danger-soft: rgba(240, 128, 123, 0.16);
+
+  --bg: #0a1226;
+  --surface: #111b35;
+  --surface-2: #162342;
+  --lavender: #262a5c;
+  --text: #e7edff;
+  --muted: #9ba9ce;
+  --line: #233157;
+  --line-strong: #31437a;
+  --highlight: rgba(255, 255, 255, 0.06);
+
+  --btn-bg: linear-gradient(180deg, #3b82ee, #2a66d4);
+  --btn-shadow: 0 1px 0 rgba(255, 255, 255, 0.22) inset, 0 8px 18px rgba(0, 0, 0, 0.4);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3), 0 4px 10px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 1px 0 var(--highlight) inset, 0 2px 4px rgba(0, 0, 0, 0.3), 0 14px 30px rgba(0, 0, 0, 0.32);
+  --shadow-lg: 0 2px 6px rgba(0, 0, 0, 0.4), 0 28px 56px rgba(0, 0, 0, 0.5);
+
+  color-scheme: dark;
+}
